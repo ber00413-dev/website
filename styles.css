@@ -1,0 +1,83 @@
+.toppart {
+	background-image: url("../photos/headerphoto.png");
+	height: 100vh;
+	background-color: #AF642640;
+	background-blend-mode: overlay;
+
+	
+}
+
+	.ticket {
+	background-image: url("../photos/ticket.png");
+	scale: 0.6;
+	height: 515px;
+	width: 375px;
+	position: absolute;
+	top:20px;
+	right: 20px;
+
+}
+
+.ticketsubtext{
+	position:relative;
+	top: 10px;
+	font-size: 50px;
+	text-align: center;
+
+}
+.money {
+	font-size: 200px;
+	color: yellow;
+	bottom: 150px;
+	position: relative;
+	text-align: center;
+}
+
+.header {
+	font-size: 80px;
+	color: white;
+	width:500px;
+
+
+}
+.subheading {
+	background-color: #5F5A13BF;
+	width: 60%;
+	padding: 20px;
+
+	color: white;
+
+}
+
+.title {
+	width:70%;
+		margin-left: 30px;
+
+
+}
+
+body{
+	margin: 0;
+
+}
+
+.background{
+	background-color: orange;
+	padding-top: 100px;
+}
+
+.mazetext{
+	float: right;
+	width: 30%;
+	margin-right: 100px;
+
+}
+
+.maze{
+	width: 50%;
+}
+
+.mazepart{
+	height: 600px;
+	width: 100%;
+}
